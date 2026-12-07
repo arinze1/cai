@@ -609,52 +609,6 @@ Machine-readable metadata lives in [`CITATION.cff`](CITATION.cff).
 
 ---
 
-## 🙏 Acknowledgements
-
-**To the European Union.** CAI was developed by [Alias Robotics](https://aliasrobotics.com) and co-funded
-through the EIC Accelerator project **RIS** ([GA 101161136](https://cordis.europa.eu/project/id/101161136)),
-HORIZON-EIC-2023-ACCELERATOR-01 call. That funding is the reason this research exists and is public.
-
-**To every contributor** who filed one of the 275 issues, opened one of the 195 pull requests, ported CAI
-to new platforms, wrote agents, broke things in creative ways and told us about it: thank you. Much of what
-makes [CSI](https://aliasrobotics.com/cybersecuritysuperintelligence.php) robust today was learned from
-your reports. Those 275 issues and 195 pull requests stay public here permanently, and the work of all
-103 authors is present in every file of this snapshot.
-
-**To our academic collaborators** at partner institutions worldwide, for co-authorship, rigour, and for
-pushing benchmark design, curricula and defense mechanisms further than a company could alone. Research
-collaboration on Cybersecurity AI continues at
-[research@aliasrobotics.com](mailto:research@aliasrobotics.com) — PhD projects, benchmarking studies with
-[CAIBench](https://arxiv.org/abs/2510.24317), security education initiatives and dataset access.
-
-**To the open source we built on** — agentic principles inspired by OpenAI's
-[`swarm`](https://github.com/openai/swarm) and [`openai-agents-python`](https://github.com/openai/openai-agents-python);
-model routing from [`LiteLLM`](https://github.com/BerriAI/litellm); tracing and observability from
-[`phoenix`](https://github.com/Arize-ai/phoenix).
-
-**To [PentestGPT](https://arxiv.org/abs/2308.06782)** and the USENIX Security community, where this line of
-research began.
-
----
-
-## ⚖️ License and disclaimer
-
-This project combines MIT-licensed components — derived from
-[`openai/openai-agents-python`](https://github.com/openai/openai-agents-python), under `src/cai/agents` —
-with proprietary additions licensed for research purposes only.
-See [`LICENSE`](LICENSE) · [`LICENSE-MIT`](LICENSE-MIT) · [`DISCLAIMER`](DISCLAIMER).
-
-> [!WARNING]
-> Access to this library, and use of the information and materials herein, is **not intended, and is
-> prohibited, where such access or use violates applicable laws or regulations**. The authors do not
-> encourage or promote unauthorised tampering with running systems; doing so can cause serious human harm
-> and material damage.
->
-> ***Pentest for good instead.*** By downloading, using or modifying this source code, you agree to the
-> terms of the [`LICENSE`](LICENSE) and the limitations set out in the [`DISCLAIMER`](DISCLAIMER).
-
----
-
 <div align="center">
 
 ### The framework is archived. The research is not.
